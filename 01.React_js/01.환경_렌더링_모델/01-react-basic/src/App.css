@@ -1,0 +1,17 @@
+.header {
+  padding: 48px 0;
+}
+
+.header__title {
+  margin-bottom: 24px;
+
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.navigation {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
