@@ -1,0 +1,47 @@
+body {
+  background-color: #20212b;
+
+  font-family: "Noto Sans KR", sans-serif;
+  color: #fff;
+  letter-spacing: 4px;
+}
+
+button {
+  padding: 16px;
+  border: 1px solid #b0b053;
+  border-radius: 12px;
+  margin: 0;
+  background: #313452;
+
+  color: #fff;
+  font-size: 16px;
+  letter-spacing: 2px;
+
+  cursor: pointer;
+}
+
+/* -------------------- */
+
+.click-counter__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+
+  min-height: 100vh;
+}
+
+.click-counter__title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.count {
+  font-size: 16px;
+}
+
+.count-button__list {
+  display: flex;
+  gap: 16px;
+}

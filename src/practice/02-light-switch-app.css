@@ -1,21 +1,42 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #20212b;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+}
+
 .light-app {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: center;
   gap: 24px;
 
+  min-height: 100vh;
+
+  color: #fff;
   transition: color 0.4s;
 }
 
 .light-app h1 {
-  font-size: 16px;
-  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 4px;
 }
 
 .bulb {
   display: flex;
   flex-direction: column;
   align-items: center;
+
   margin: 30px 0;
 }
 
@@ -24,15 +45,17 @@
   height: 130px;
   border-radius: 50%;
   background-color: #555762;
+
   transition:
     background-color 0.4s,
     box-shadow 0.4s;
 }
 
 .bulb__body {
-  margin-top: -6px;
   width: 50px;
   height: 40px;
+  border-radius: 0 0 12px 12px;
+  margin-top: -5px;
   background: repeating-linear-gradient(
     to bottom,
     #9ca3af 0px,
@@ -40,38 +63,40 @@
     #6b7280 5px,
     #6b7280 8px
   );
-  border-radius: 0 0 12px 12px;
 }
 
 .on .bulb__head {
   background-color: #ffdb54;
   box-shadow:
-    0 0 40px #ffbd54,
-    0 0 100px #ffbd5480;
+    0 0 40px #ffdb54,
+    0 0 100px #ffdb5480;
 }
 
 .message {
-  font-size: 24px;
+  font-size: 22px;
   font-weight: 700;
 }
 
 .switch {
   position: relative;
+
   width: 76px;
   height: 38px;
   padding: 4px;
-  border: none;
   border-radius: 100px;
   background-color: #555762;
+
   transition: background-color 0.3s;
 }
 
 .switch__handle {
   display: block;
+
   width: 30px;
   height: 30px;
   border-radius: 50%;
   background-color: #fff;
+
   transition: transform 0.3s;
 }
 
@@ -84,5 +109,7 @@
 }
 
 .status {
-  font-size: 16px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
 }
