@@ -1,1 +1,18 @@
+body {
+  background-color: #20212b;
+  color: #fff;
+  font-family: "Noto Sans KR", sans-serif;
+}
 
+button {
+  padding: 16px;
+  border: 1px solid #b0b053;
+  border-radius: 12px;
+  margin: 0;
+  background: #313452;
+
+  color: #fff;
+  font-size: 16px;
+
+  cursor: pointer;
+}

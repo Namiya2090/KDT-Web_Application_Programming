@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./click-counter.css";
+import "./01-click-counter.css";
 
 function ClickCounter() {
   const [count, setCount] = useState(0);
@@ -17,10 +17,10 @@ function ClickCounter() {
   }
 
   return (
-    <div className="click-counter__container">
+    <div className="click-counter">
       <h1 className="click-counter__title">내 클릭 카운터</h1>
-      <p className="count">총 {count}회</p>
-      <ul className="count-button__list">
+      <p className="cilck-counter__count">총 {count}회</p>
+      <ul className="click-counter-button__list">
         <li>
           <button onClick={addOne}>+1</button>
         </li>

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./light-switch-app.css";
+import "./02-light-switch-app.css";
 
 function LightSwitch() {
   const [isOn, setIsOn] = useState(false);
@@ -9,22 +9,26 @@ function LightSwitch() {
   }
 
   return (
-    <div className={`light-app ${isOn ? "on" : "off"}`}>
+    <div className={`light-switch-app ${isOn ? "on" : "off"}`}>
       <h1>LIGHT SWITCH</h1>
 
-      <div className="bulb">
-        <div className="bulb__head"></div>
-        <div className="bulb__body"></div>
+      <div className="light-switch-app__bulb">
+        <div className="light-switch-app__bulb-head"></div>
+        <div className="light-switch-app__bulb-body"></div>
       </div>
 
-      <p className="message">
+      <p className="light-switch-app__message">
         {isOn ? "전구가 켜졌어요!" : "전구가 꺼졌어요!"}
       </p>
 
-      <button type="button" className="switch" onClick={toggleLight}>
-        <span className="switch__handle"></span>
+      <button
+        type="button"
+        className="light-switch-app__switch"
+        onClick={toggleLight}
+      >
+        <span className="light-switch-app__switch-handle"></span>
       </button>
-      <span className="status">{isOn ? "ON" : "OFF"}</span>
+      <span className="light-switch-app__status">{isOn ? "ON" : "OFF"}</span>
     </div>
   );
 }
