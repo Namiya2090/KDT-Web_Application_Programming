@@ -1,6 +1,7 @@
 import { useState } from "react";
 import "./04-list-state.css";
 
+// 할 일 객체들
 const todos = [
   { id: 11, text: "수첩 챙기기", done: true },
   { id: 12, text: "사진 촬영", done: false },
@@ -9,7 +10,9 @@ const todos = [
 ];
 
 export default function App() {
+  // 완료 상태
   const [onlyDone, setOnlyDone] = useState(false);
+  // 완료 항목 or 전체 항목
   const visible = onlyDone ? todos.filter((todo) => todo.done) : todos;
   return (
     <section className="list-state">
