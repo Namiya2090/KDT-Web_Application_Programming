@@ -1,4 +1,4 @@
-.list-state {
+.list-render-filtering {
   display: flex;
   align-items: center;
   flex-direction: column;
@@ -8,11 +8,11 @@
   text-align: center;
 }
 
-.list-state__done-toggle {
+.list-render-filtering__done-toggle {
   padding: 8px 12px;
 }
 
-.list-state__list {
+.list-render-filtering__list {
   display: flex;
   flex-direction: column;
   gap: 8px;
