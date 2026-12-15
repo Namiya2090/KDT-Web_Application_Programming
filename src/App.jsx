@@ -1,7 +1,7 @@
 import ClickCounter from "./practice/01-click-counter.jsx";
 import LightSwitch from "./practice/02-light-switch-app.jsx";
 import PostLike from "./practice/03-posts-and-likes.jsx";
-import ListRenderFiltering from "./practice/04-list-render-filtering.jsx";
+import TodoRenderFiltering from "./practice/04-todo-render-filtering.jsx";
 
 // 실습 페이지 키워드 목록
 const practiceKeyword = [
@@ -9,7 +9,7 @@ const practiceKeyword = [
   "clickCounter",
   "lightSwitch",
   "postLike",
-  "listRenderFiltering",
+  "todoRenderFiltering",
 ];
 const currentPage = practiceKeyword[4];
 
@@ -20,7 +20,7 @@ export default function App() {
       {currentPage === "clickCounter" && <ClickCounter />}
       {currentPage === "lightSwitch" && <LightSwitch />}
       {currentPage === "postLike" && <PostLike />}
-      {currentPage === "listRenderFiltering" && <ListRenderFiltering />}
+      {currentPage === "todoRenderFiltering" && <TodoRenderFiltering />}
     </main>
   );
 }

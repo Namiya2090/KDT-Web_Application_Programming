@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./04-list-render-filtering.css";
+import "./04-todo-render-filtering.css";
 
 // 할 일 객체들
 const todos = [
@@ -9,23 +9,23 @@ const todos = [
   { id: 14, text: "우유 사기", done: false },
 ];
 
-export default function ListRenderFiltering() {
+export default function TodoRenderFiltering() {
   // 완료 상태
   const [onlyDone, setOnlyDone] = useState(false);
   // 완료 항목 or 전체 항목
   const visible = onlyDone ? todos.filter((todo) => todo.done) : todos;
   return (
-    <section className="list-render-filtering">
+    <section className="todo-render-filtering">
       <h2>
         표시 {visible.length}개 / 전체 {todos.length}개
       </h2>
       <button
         onClick={() => setOnlyDone(!onlyDone)}
-        className="list-render-filtering__done-toggle"
+        className="todo-render-filtering__done-toggle"
       >
         {onlyDone ? "전체 보기" : "완료만 보기"}
       </button>
-      <ul className="list-render-filtering__list">
+      <ul className="todo-render-filtering__list">
         {visible.map((todo) => (
           <li key={todo.id}>
             {todo.text} / {todo.done ? "완료" : "할 일"}
