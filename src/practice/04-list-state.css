@@ -1,0 +1,19 @@
+.list-state {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 32px;
+
+  margin-top: 50px;
+  text-align: center;
+}
+
+.list-state__done-toggle {
+  padding: 8px 12px;
+}
+
+.list-state__list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

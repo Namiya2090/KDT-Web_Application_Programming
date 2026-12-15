@@ -18,7 +18,7 @@ function ClickCounter() {
   }
 
   return (
-    <div className="click-counter">
+    <section className="click-counter">
       <h1 className="click-counter__title">내 클릭 카운터</h1>
       <p className="cilck-counter__count">총 {count}회</p>
       <ul className="click-counter-button__list">
@@ -32,7 +32,7 @@ function ClickCounter() {
           <button onClick={resetCount}>Reset</button>
         </li>
       </ul>
-    </div>
+    </section>
   );
 }
 

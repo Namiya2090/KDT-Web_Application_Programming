@@ -10,7 +10,7 @@ function LightSwitch() {
   }
 
   return (
-    <div className={`light-switch-app ${isOn ? "on" : "off"}`}>
+    <section className={`light-switch-app ${isOn ? "on" : "off"}`}>
       <h1>LIGHT SWITCH</h1>
 
       <div className="light-switch-app__bulb">
@@ -30,7 +30,7 @@ function LightSwitch() {
         <span className="light-switch-app__switch-handle"></span>
       </button>
       <span className="light-switch-app__status">{isOn ? "ON" : "OFF"}</span>
-    </div>
+    </section>
   );
 }
 

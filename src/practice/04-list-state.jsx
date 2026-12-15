@@ -1,0 +1,34 @@
+import { useState } from "react";
+import "./04-list-state.css";
+
+const todos = [
+  { id: 11, text: "수첩 챙기기", done: true },
+  { id: 12, text: "사진 촬영", done: false },
+  { id: 13, text: "화분에 물 주기", done: true },
+  { id: 14, text: "우유 사기", done: false },
+];
+
+export default function App() {
+  const [onlyDone, setOnlyDone] = useState(false);
+  const visible = onlyDone ? todos.filter((todo) => todo.done) : todos;
+  return (
+    <section className="list-state">
+      <h2>
+        표시 {visible.length}개 / 전체 {todos.length}개
+      </h2>
+      <button
+        onClick={() => setOnlyDone(!onlyDone)}
+        className="list-state__done-toggle"
+      >
+        {onlyDone ? "전체 보기" : "완료만 보기"}
+      </button>
+      <ul className="list-state__list">
+        {visible.map((todo) => (
+          <li key={todo.id}>
+            {todo.text} / {todo.done ? "완료" : "할 일"}
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
