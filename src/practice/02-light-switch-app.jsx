@@ -2,6 +2,7 @@ import { useState } from "react";
 import "./02-light-switch-app.css";
 
 function LightSwitch() {
+  // 전구의 켜짐 상태 지정
   const [isOn, setIsOn] = useState(false);
 
   function toggleLight() {

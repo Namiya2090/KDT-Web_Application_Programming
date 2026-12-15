@@ -4,6 +4,7 @@ import PostAuthor from "./03-PostAuthor.jsx";
 import PostSource from "./03-PostSource.jsx";
 import "./03-Post.css";
 
+// 객체 구조 분해 할당으로 전달된 props 받기
 export default function Post({ name = "익명", source }) {
   const [liked, setLiked] = useState(false);
 

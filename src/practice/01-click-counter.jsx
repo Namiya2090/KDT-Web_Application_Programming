@@ -2,6 +2,7 @@ import { useState } from "react";
 import "./01-click-counter.css";
 
 function ClickCounter() {
+  // 카운트 수 상태 지정
   const [count, setCount] = useState(0);
 
   function addOne() {
