@@ -1,11 +1,8 @@
 .light-switch-app {
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
   gap: 24px;
-
-  min-height: 100vh;
 
   color: #fff;
   transition: color 0.4s;

@@ -7,8 +7,8 @@ export default function PostLike() {
   const [writer, setWriter] = useState("지우");
 
   return (
-    <section className="posts-and-likes__box">
-      <label>
+    <section className="posts-and-likes">
+      <label className="posts-and-likes__second-author">
         두 번째 글 작성자
         <select
           value={writer}

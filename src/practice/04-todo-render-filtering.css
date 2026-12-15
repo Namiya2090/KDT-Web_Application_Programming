@@ -1,11 +1,8 @@
 .todo-render-filtering {
   display: flex;
-  align-items: center;
   flex-direction: column;
+  align-items: center;
   gap: 32px;
-
-  margin-top: 50px;
-  text-align: center;
 }
 
 .todo-render-filtering__done-toggle {
@@ -15,5 +12,6 @@
 .todo-render-filtering__list {
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: 8px;
 }
