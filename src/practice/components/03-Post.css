@@ -1,0 +1,18 @@
+.posts-and-likes {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+
+  /* min-height: 100vh; */
+}
+
+.posts-and-likes__title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.posts-and-likes__count {
+  font-size: 16px;
+}

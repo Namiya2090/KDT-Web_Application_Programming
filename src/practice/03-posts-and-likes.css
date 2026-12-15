@@ -1,18 +1,12 @@
-.posts-and-likes {
+.posts-and-likes__box {
   display: flex;
-  flex-direction: column;
-  align-items: center;
+  flex-wrap: wrap;
   justify-content: center;
-  gap: 24px;
-
-  min-height: 100vh;
+  gap: 48px;
 }
 
-.posts-and-likes__title {
-  font-size: 24px;
-  font-weight: 700;
-}
-
-.posts-and-likes__count {
-  font-size: 16px;
+.posts-and-likes__box > label {
+  width: 100%;
+  margin-top: 100px;
+  text-align: center;
 }

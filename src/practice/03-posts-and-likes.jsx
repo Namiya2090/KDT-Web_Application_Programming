@@ -1,26 +1,25 @@
 import { useState } from "react";
-import dayjs from "dayjs";
-import PostAuthor from "./components/03-PostAuthor.jsx";
-import PostSource from "./components/03-PostSource.jsx";
+import Post from "./components/03-Post.jsx";
 import "./03-posts-and-likes.css";
 
 export default function PostLike() {
-  const [liked, setLiked] = useState(false);
-
-  function handleLike() {
-    setLiked(!liked);
-  }
+  const [writer, setWriter] = useState("준호");
 
   return (
-    <div className="posts-and-likes">
-      <h1 className="posts-and-likes__title">우리반 게시물</h1>
-      <PostAuthor />
-      <p>게시일 {dayjs("2026-12-10").format("YYYY.MM.DD")}</p>
-      <PostSource />
-      <button type="button" onClick={handleLike}>
-        {liked ? "좋아요 취소" : "좋아요"}
-      </button>
-      <p className="posts-and-likes__count">좋아요 {10 + Number(liked)}개</p>
+    <div className="posts-and-likes__box">
+      <label>
+        두 번째 글 작성자
+        <select
+          value={writer}
+          onChange={(event) => setWriter(event.target.value)}
+        >
+          <option>지우</option>
+          <option>민지</option>
+          <option>다은</option>
+        </select>
+      </label>
+      <Post name="철수" source="JTBC" />
+      <Post name={writer} source="SBS" />
     </div>
   );
 }
