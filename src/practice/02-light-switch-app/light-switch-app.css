@@ -4,6 +4,11 @@
   align-items: center;
   gap: 24px;
 
+  min-width: 100vw;
+  min-height: 100vh;
+  padding-top: 24px;
+  background-color: #20212b;
+
   color: #fff;
   transition: color 0.4s;
 }
@@ -53,7 +58,7 @@
     0 0 100px #ffdb5480;
 }
 
-.light-switch-app__message {
+.light-switch-app__state-message {
   font-size: 22px;
   font-weight: 700;
 }
@@ -90,7 +95,7 @@
   transform: translateX(38px);
 }
 
-.light-switch-app__status {
+.light-switch-app__state {
   font-size: 14px;
   font-weight: 700;
   letter-spacing: 2px;

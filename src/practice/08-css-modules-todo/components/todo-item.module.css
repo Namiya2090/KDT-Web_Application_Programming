@@ -1,0 +1,17 @@
+.todo-item {
+  margin-bottom: 4px;
+}
+
+.picked {
+  background: #e1f6ee;
+  color: #154d3f;
+}
+
+.done {
+  text-decoration: line-through;
+}
+
+.pick-toggle:focus-visible {
+  outline: 3px solid #155fc2;
+  outline-offset: 2px;
+}

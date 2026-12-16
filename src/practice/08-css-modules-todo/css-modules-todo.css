@@ -1,0 +1,12 @@
+.css-modules-todo {
+  margin: 24px;
+}
+
+.css-modules-todo > * {
+  margin-bottom: 16px;
+}
+
+.css-modules-todo__done-toggle {
+  display: inline-block;
+  margin-right: 8px;
+}

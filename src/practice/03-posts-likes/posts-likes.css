@@ -1,0 +1,15 @@
+.posts-likes {
+  margin: 24px;
+}
+
+.posts-likes > * {
+  margin-bottom: 16px;
+}
+
+.posts-likes__second-post-author {
+  display: block;
+}
+
+.posts-likes__post-title {
+  margin-bottom: 8px;
+}

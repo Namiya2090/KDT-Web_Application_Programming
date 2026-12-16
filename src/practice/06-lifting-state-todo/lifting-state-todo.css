@@ -1,0 +1,17 @@
+.lifting-state-todo {
+  margin: 24px;
+}
+
+.lifting-state-todo > * {
+  margin-bottom: 16px;
+}
+
+.lifting-state-todo__selected-todo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lifting-state-todo__todo-item {
+  margin-bottom: 4px;
+}

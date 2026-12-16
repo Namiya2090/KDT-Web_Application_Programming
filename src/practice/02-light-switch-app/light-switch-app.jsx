@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./02-light-switch-app.css";
+import "./light-switch-app.css";
 
 function LightSwitch() {
   // 전구의 켜짐 상태 지정
@@ -18,7 +18,7 @@ function LightSwitch() {
         <div className="light-switch-app__bulb-body"></div>
       </div>
 
-      <p className="light-switch-app__message">
+      <p className="light-switch-app__state-message">
         {isOn ? "전구가 켜졌어요!" : "전구가 꺼졌어요!"}
       </p>
 
@@ -29,7 +29,7 @@ function LightSwitch() {
       >
         <span className="light-switch-app__switch-handle"></span>
       </button>
-      <span className="light-switch-app__status">{isOn ? "ON" : "OFF"}</span>
+      <span className="light-switch-app__state">{isOn ? "ON" : "OFF"}</span>
     </section>
   );
 }

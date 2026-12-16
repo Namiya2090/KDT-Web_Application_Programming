@@ -1,0 +1,11 @@
+.todo-render-filtering {
+  margin: 24px;
+}
+
+.todo-render-filtering > * {
+  margin-bottom: 16px;
+}
+
+.todo-render-filtering__list {
+  padding-left: 20px;
+}

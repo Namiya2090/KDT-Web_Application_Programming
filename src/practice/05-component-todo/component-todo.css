@@ -1,0 +1,11 @@
+.component-todo {
+  margin: 24px;
+}
+
+.component-todo > * {
+  margin-bottom: 16px;
+}
+
+.component-todo__title {
+  margin-bottom: 8px;
+}

@@ -1,0 +1,16 @@
+.conditional-rendering-todo {
+  margin: 24px;
+}
+
+.conditional-rendering-todo > * {
+  margin-bottom: 16px;
+}
+
+.conditional-rendering-todo__done-toggle {
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.conditional-rendering-todo__todo-item {
+  margin-bottom: 4px;
+}

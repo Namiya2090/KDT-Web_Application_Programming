@@ -1,6 +1,6 @@
-import TodoItem from "./components/05-todo-item.jsx";
-import TodoPanel from "./components/05-todo-panel.jsx";
-import "./05-component-todo.css";
+import TodoItem from "./components/todo-item.jsx";
+import TodoPanel from "./components/todo-panel.jsx";
+import "./component-todo.css";
 
 // 할 일 객체들
 const todos = [
