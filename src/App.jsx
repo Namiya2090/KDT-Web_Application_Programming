@@ -7,6 +7,7 @@ import LiftingStateTodo from "./practice/06-lifting-state-todo/lifting-state-tod
 import ConditionalRenderingTodo from "./practice/07-conditional-rendering-todo/conditional-rendering-todo.jsx";
 import CssModulesTodo from "./practice/08-css-modules-todo/css-modules-todo.jsx";
 import RenderCommitTodo from "./practice/09-render-commit-todo/render-commit-todo.jsx";
+import KeyTodo from "./practice/10-key-todo/key-todo.jsx";
 
 // 실습 페이지 키워드 목록
 const practiceKeyword = [
@@ -20,8 +21,9 @@ const practiceKeyword = [
   "conditionalRenderingTodo",
   "cssModulesTodo",
   "renderCommitTodo",
+  "keyTodo",
 ];
-const currentPage = practiceKeyword[9];
+const currentPage = practiceKeyword[10];
 
 export default function App() {
   // 키워드에 맞는 페이지를 반환
@@ -38,6 +40,7 @@ export default function App() {
       )}
       {currentPage === "cssModulesTodo" && <CssModulesTodo />}
       {currentPage === "renderCommitTodo" && <RenderCommitTodo />}
+      {currentPage === "keyTodo" && <KeyTodo />}
     </>
   );
 }
