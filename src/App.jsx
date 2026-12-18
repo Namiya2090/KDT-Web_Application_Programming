@@ -9,6 +9,8 @@ import CssModulesTodo from "./practice/08-css-modules-todo/css-modules-todo.jsx"
 import RenderCommitTodo from "./practice/09-render-commit-todo/render-commit-todo.jsx";
 import KeyTodo from "./practice/10-key-todo/key-todo.jsx";
 import FormSubmitMemo from "./practice/11-form-submit-memo/form-submit-memo.jsx";
+import ControlledInputGreeting from "./practice/12-controlled-input-greeting/controlled-input-greeting.jsx";
+import SearchPreview from "./practice/13-search-preview/search-preview.jsx";
 
 // 실습 페이지 키워드 목록
 const practiceKeyword = [
@@ -24,8 +26,10 @@ const practiceKeyword = [
   "renderCommitTodo",
   "keyTodo",
   "formSubmitMemo",
+  "controlledInputGreeting",
+  "searchPreview",
 ];
-const currentPage = practiceKeyword[11];
+const currentPage = practiceKeyword[13];
 
 export default function App() {
   // 키워드에 맞는 페이지를 반환
@@ -44,6 +48,8 @@ export default function App() {
       {currentPage === "renderCommitTodo" && <RenderCommitTodo />}
       {currentPage === "keyTodo" && <KeyTodo />}
       {currentPage === "formSubmitMemo" && <FormSubmitMemo />}
+      {currentPage === "controlledInputGreeting" && <ControlledInputGreeting />}
+      {currentPage === "searchPreview" && <SearchPreview />}
     </>
   );
 }

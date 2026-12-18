@@ -1,0 +1,50 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 24px;
+}
+
+.inputField {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.inputField > input,
+.inputField > button {
+  padding: 4px 8px;
+  border: 1px solid #9aaac0;
+  border-radius: 4px;
+}
+
+.inputField > button {
+  background-color: #254b80;
+  color: #fff;
+  cursor: pointer;
+}
+
+.prodList p {
+  margin-bottom: 8px;
+}
+
+.prodList ul {
+  padding: 0;
+  list-style-type: none;
+}
+
+.prodList li {
+  position: relative;
+  padding: 3px 0;
+}
+
+.prodList li::after {
+  position: absolute;
+  top: 100%;
+  left: 0;
+
+  content: "";
+  width: 200px;
+  height: 1px;
+  background-color: #d5e0ef;
+}
