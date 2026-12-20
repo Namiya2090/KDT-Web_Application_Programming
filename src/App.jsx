@@ -11,45 +11,51 @@ import KeyTodo from "./practice/10-key-todo/key-todo.jsx";
 import FormSubmitMemo from "./practice/11-form-submit-memo/form-submit-memo.jsx";
 import ControlledInputGreeting from "./practice/12-controlled-input-greeting/controlled-input-greeting.jsx";
 import SearchPreview from "./practice/13-search-preview/search-preview.jsx";
+import Useref from "./practice/14-useref-timer/useref.jsx";
+import Timer from "./practice/15-timer/timer.jsx";
 
 // 실습 페이지 키워드 목록
 const practiceKeyword = [
   "none",
-  "clickCounter",
-  "lightSwitch",
-  "postLike",
-  "todoRenderFiltering",
-  "componentTodo",
-  "liftingStateTodo",
-  "conditionalRenderingTodo",
-  "cssModulesTodo",
-  "renderCommitTodo",
-  "keyTodo",
-  "formSubmitMemo",
-  "controlledInputGreeting",
-  "searchPreview",
+  "ClickCounter",
+  "LightSwitch",
+  "PostLike",
+  "TodoRenderFiltering",
+  "ComponentTodo",
+  "LiftingStateTodo",
+  "ConditionalRenderingTodo",
+  "CssModulesTodo",
+  "RenderCommitTodo",
+  "KeyTodo",
+  "FormSubmitMemo",
+  "ControlledInputGreeting",
+  "SearchPreview",
+  "Useref",
+  "Timer",
 ];
-const currentPage = practiceKeyword[13];
+const currentPage = practiceKeyword[15];
 
 export default function App() {
   // 키워드에 맞는 페이지를 반환
   return (
     <>
-      {currentPage === "clickCounter" && <ClickCounter />}
-      {currentPage === "lightSwitch" && <LightSwitch />}
-      {currentPage === "postLike" && <PostLike />}
-      {currentPage === "todoRenderFiltering" && <TodoRenderFiltering />}
-      {currentPage === "componentTodo" && <ComponentTodo />}
-      {currentPage === "liftingStateTodo" && <LiftingStateTodo />}
-      {currentPage === "conditionalRenderingTodo" && (
+      {currentPage === "ClickCounter" && <ClickCounter />}
+      {currentPage === "LightSwitch" && <LightSwitch />}
+      {currentPage === "PostLike" && <PostLike />}
+      {currentPage === "TodoRenderFiltering" && <TodoRenderFiltering />}
+      {currentPage === "ComponentTodo" && <ComponentTodo />}
+      {currentPage === "LiftingStateTodo" && <LiftingStateTodo />}
+      {currentPage === "ConditionalRenderingTodo" && (
         <ConditionalRenderingTodo />
       )}
-      {currentPage === "cssModulesTodo" && <CssModulesTodo />}
-      {currentPage === "renderCommitTodo" && <RenderCommitTodo />}
-      {currentPage === "keyTodo" && <KeyTodo />}
-      {currentPage === "formSubmitMemo" && <FormSubmitMemo />}
-      {currentPage === "controlledInputGreeting" && <ControlledInputGreeting />}
-      {currentPage === "searchPreview" && <SearchPreview />}
+      {currentPage === "CssModulesTodo" && <CssModulesTodo />}
+      {currentPage === "RenderCommitTodo" && <RenderCommitTodo />}
+      {currentPage === "KeyTodo" && <KeyTodo />}
+      {currentPage === "FormSubmitMemo" && <FormSubmitMemo />}
+      {currentPage === "ControlledInputGreeting" && <ControlledInputGreeting />}
+      {currentPage === "SearchPreview" && <SearchPreview />}
+      {currentPage === "Useref" && <Useref />}
+      {currentPage === "Timer" && <Timer />}
     </>
   );
 }

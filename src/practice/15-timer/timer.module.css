@@ -1,0 +1,12 @@
+.useref {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  margin: 24px;
+}
+
+.btnBox {
+  display: flex;
+  gap: 8px;
+}
