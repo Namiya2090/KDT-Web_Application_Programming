@@ -1,0 +1,32 @@
+.arrayAddDelete {
+  width: 300px;
+  margin: 24px;
+}
+
+.form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-bottom: 16px;
+}
+
+.form > input {
+  flex: 1;
+  min-width: 0;
+}
+
+.prodList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  padding: 0;
+  list-style-type: none;
+}
+
+.prodList > li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
