@@ -1,0 +1,109 @@
+.profile {
+  --bg: #f0f4fa;
+  --text: #162943;
+  --surface: #ffffff;
+  --line: #a3b5cb;
+  --accent: #2350a1;
+}
+
+/* 마이페이지의 data-theme이 dark일 때 아래 값으로 바꿉니다. */
+.profile[data-theme="dark"] {
+  --bg: #111a2b;
+  --text: #f3f6fc;
+  --surface: #202f49;
+  --line: #7388a8;
+  --accent: #a1c6ff;
+}
+
+.profile {
+  max-width: 420px;
+  padding: 24px;
+  margin: 48px auto;
+  border-radius: 8px;
+  background-color: var(--bg);
+
+  color: var(--text);
+}
+
+.profile header,
+.profile div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.profile header {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.profile h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.profile span {
+  color: var(--accent);
+  font-size: 14px;
+}
+
+.profile p {
+  margin: 12px 0;
+  padding: 10px 14px;
+  background: var(--surface);
+  border-radius: 8px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.profile input,
+.profile button {
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 5px 10px;
+}
+
+.profile input[name="nickname"] {
+  flex: 1;
+  min-width: 0;
+}
+
+.profile input[type="checkbox"] {
+  margin: 0;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent);
+}
+
+.profile div + div {
+  margin: 12px 0;
+}
+
+.profile button {
+  background: var(--accent);
+  color: var(--surface);
+  border: none;
+  cursor: pointer;
+}
+
+.shoe {
+  display: block;
+  width: min(260px, 100%);
+  margin: 10px auto;
+  background: #f1f5fc;
+  border-radius: 12px;
+}
+.mode {
+  padding: 14px;
+  border-radius: 8px;
+  background: #ecf0f6;
+  color: #26374d;
+  overflow-wrap: anywhere;
+}
+.mode.dark {
+  background: #202a3c;
+  color: white;
+}
