@@ -1,0 +1,27 @@
+.StateQueueCounter {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  margin: 24px;
+}
+
+.priceNotice {
+  font-size: 1.5rem;
+}
+
+.btnBox {
+  display: flex;
+  gap: 8px;
+}
+
+.buyData {
+  display: flex;
+  gap: 8px;
+}
+
+.progressBox {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}

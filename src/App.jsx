@@ -11,9 +11,10 @@ import KeyTodo from "./practice/10-key-todo/key-todo.jsx";
 import FormSubmitMemo from "./practice/11-form-submit-memo/form-submit-memo.jsx";
 import ControlledInputGreeting from "./practice/12-controlled-input-greeting/controlled-input-greeting.jsx";
 import SearchPreview from "./practice/13-search-preview/search-preview.jsx";
-import Useref from "./practice/14-useref-timer/useref.jsx";
+import Useref from "./practice/14-useref/useref.jsx";
 import Timer from "./practice/15-timer/timer.jsx";
 import FormValidationTodo from "./practice/16-form-validation-todo/form-validation-todo.jsx";
+import StateQueueCounter from "./practice/17-state-queue-counter/state-queue-counter.jsx";
 
 // 실습 페이지 키워드 목록
 const practiceKeyword = [
@@ -34,8 +35,9 @@ const practiceKeyword = [
   "Useref",
   "Timer",
   "FormValidationTodo",
+  "StateQueueCounter",
 ];
-const currentPage = practiceKeyword[16];
+const currentPage = practiceKeyword[17];
 
 export default function App() {
   // 키워드에 맞는 페이지를 반환
@@ -59,6 +61,7 @@ export default function App() {
       {currentPage === "Useref" && <Useref />}
       {currentPage === "Timer" && <Timer />}
       {currentPage === "FormValidationTodo" && <FormValidationTodo />}
+      {currentPage === "StateQueueCounter" && <StateQueueCounter />}
     </>
   );
 }
