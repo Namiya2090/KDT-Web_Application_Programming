@@ -1,4 +1,5 @@
 import { useState, useRef, useId } from "react";
+import styles from "./form-validation-todo.module.css";
 
 // 닉네임 유효성 검사
 function validate(value) {
@@ -72,24 +73,26 @@ export default function FormValidationTodo() {
   }
 
   return (
-    <form onSubmit={submit}>
-      <label htmlFor={fieldId}>닉네임</label>
-      <input
-        type="text"
-        id={fieldId}
-        ref={field}
-        value={text}
-        onChange={(e) => {
-          setText(e.target.value);
-          setMessage("");
-        }}
-        onBlur={() => setTouched(true)}
-        aria-invalid={Boolean(error)}
-        aria-describedby={hintId}
-      />
+    <form onSubmit={submit} className={styles.form}>
+      <div>
+        <label htmlFor={fieldId}>닉네임</label>{" "}
+        <input
+          type="text"
+          id={fieldId}
+          ref={field}
+          value={text}
+          onChange={(e) => {
+            setText(e.target.value);
+            setMessage("");
+          }}
+          onBlur={() => setTouched(true)}
+          aria-invalid={Boolean(error)}
+          aria-describedby={hintId}
+        />
+      </div>
       {/* error가 false면 뒤의 문구 출력 */}
       <p id={hintId}>{error || "닉네임을 12자 이내로 작성하세요"}</p>
-      <button disabled={isSubmitting}>
+      <button disabled={isSubmitting} className={styles.btn}>
         {isSubmitting ? "가입 중" : "가입"}
       </button>
       <p role="status">{message}</p>
