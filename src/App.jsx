@@ -13,6 +13,7 @@ import ControlledInputGreeting from "./practice/12-controlled-input-greeting/con
 import SearchPreview from "./practice/13-search-preview/search-preview.jsx";
 import Useref from "./practice/14-useref-timer/useref.jsx";
 import Timer from "./practice/15-timer/timer.jsx";
+import FormValidationTodo from "./practice/16-form-validation-todo/form-validation-todo.jsx";
 
 // 실습 페이지 키워드 목록
 const practiceKeyword = [
@@ -32,8 +33,9 @@ const practiceKeyword = [
   "SearchPreview",
   "Useref",
   "Timer",
+  "FormValidationTodo",
 ];
-const currentPage = practiceKeyword[15];
+const currentPage = practiceKeyword[16];
 
 export default function App() {
   // 키워드에 맞는 페이지를 반환
@@ -56,6 +58,7 @@ export default function App() {
       {currentPage === "SearchPreview" && <SearchPreview />}
       {currentPage === "Useref" && <Useref />}
       {currentPage === "Timer" && <Timer />}
+      {currentPage === "FormValidationTodo" && <FormValidationTodo />}
     </>
   );
 }
