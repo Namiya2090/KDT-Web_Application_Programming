@@ -17,6 +17,7 @@ import FormValidationTodo from "./practice/16-form-validation-todo/form-validati
 import StateQueueCounter from "./practice/17-state-queue-counter/state-queue-counter.jsx";
 import ObjectState from "./practice/18-object-state/object-state.jsx";
 import ArrayAddDelete from "./practice/19-array-add-delete/array-add-delete.jsx";
+import ArrayUpdate from "./practice/20-array-update/array-update.jsx";
 
 // 실습 페이지 키워드 목록
 const practiceKeyword = [
@@ -40,8 +41,9 @@ const practiceKeyword = [
   "StateQueueCounter",
   "ObjectState",
   "ArrayAddDelete",
+  "ArrayUpdate",
 ];
-const currentPage = practiceKeyword[19];
+const currentPage = practiceKeyword[20];
 
 export default function App() {
   // 키워드에 맞는 페이지를 반환
@@ -68,6 +70,7 @@ export default function App() {
       {currentPage === "StateQueueCounter" && <StateQueueCounter />}
       {currentPage === "ObjectState" && <ObjectState />}
       {currentPage === "ArrayAddDelete" && <ArrayAddDelete />}
+      {currentPage === "ArrayUpdate" && <ArrayUpdate />}
     </>
   );
 }
