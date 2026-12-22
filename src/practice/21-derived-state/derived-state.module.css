@@ -1,0 +1,13 @@
+.derivedState {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  margin: 24px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
