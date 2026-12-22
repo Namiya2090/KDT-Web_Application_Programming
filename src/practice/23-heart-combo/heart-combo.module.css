@@ -1,0 +1,138 @@
+@keyframes pop {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.25);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* 전체 배경 */
+.game-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff0f5;
+}
+
+/* 게임 카드 */
+.game-card {
+  width: min(360px, 90%);
+  padding: 40px 32px;
+  background-color: white;
+  border-radius: 28px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(255, 105, 150, 0.15);
+}
+
+/* 게임 제목 */
+.game-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 900;
+  color: #ff5285;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* 콤보 영역 */
+.combo-box {
+  margin: 32px 0;
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.combo-score {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  font-size: 72px;
+  font-weight: 900;
+  color: #ff5285;
+  animation: pop 0.2s ease-out;
+}
+
+.combo-icon {
+  font-size: 48px;
+}
+
+.combo-label {
+  color: #ff95b5;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+}
+
+/* 남은 시간 */
+.timer {
+  margin: 0;
+  padding: 14px;
+  background-color: #fff0f5;
+  border-radius: 12px;
+  color: #ff5285;
+  font-size: 18px;
+  font-weight: bold;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 최고 기록 */
+.best-combo {
+  margin: 24px 0;
+  font-size: 16px;
+  font-weight: bold;
+  color: #888;
+}
+
+.best-combo span {
+  margin-left: 6px;
+  color: #ff5285;
+}
+
+/* 클릭 버튼 */
+.heart-button {
+  width: 100%;
+  padding: 18px;
+  border: none;
+  border-radius: 16px;
+  background-color: #ff6392;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 6px 0 #df4072;
+  transition: 0.1s;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+.heart-button:hover {
+  background-color: #ff477e;
+}
+
+.heart-button:active {
+  transform: translateY(6px);
+  box-shadow: none;
+}
+
+/* 안내 문구 */
+.game-guide {
+  margin: 28px 0 0;
+  color: #aaa;
+  font-size: 14px;
+}
+
+/*  타임 프로그레스바 */
+.time-bar {
+  width: 100%;
+  height: 12px;
+  margin-top: 12px;
+  accent-color: #ff6392;
+}

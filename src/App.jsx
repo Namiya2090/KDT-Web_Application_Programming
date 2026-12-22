@@ -20,6 +20,7 @@ import ArrayAddDelete from "./practice/19-array-add-delete/array-add-delete.jsx"
 import ArrayUpdate from "./practice/20-array-update/array-update.jsx";
 import DerivedState from "./practice/21-derived-state/derived-state.jsx";
 import UseEffect from "./practice/22-useeffect/useeffect.jsx";
+import HeartCombo from "./practice/23-heart-combo/heart-combo.jsx";
 
 // 실습 페이지 키워드 목록
 const practiceKeyword = [
@@ -46,8 +47,9 @@ const practiceKeyword = [
   "ArrayUpdate",
   "DerivedState",
   "UseEffect",
+  "HeartCombo",
 ];
-const currentPage = practiceKeyword[22];
+const currentPage = practiceKeyword[23];
 
 export default function App() {
   // 키워드에 맞는 페이지를 반환
@@ -77,6 +79,7 @@ export default function App() {
       {currentPage === "ArrayUpdate" && <ArrayUpdate />}
       {currentPage === "DerivedState" && <DerivedState />}
       {currentPage === "UseEffect" && <UseEffect />}
+      {currentPage === "HeartCombo" && <HeartCombo />}
     </>
   );
 }
