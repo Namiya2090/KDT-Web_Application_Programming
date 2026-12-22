@@ -19,6 +19,7 @@ import ObjectState from "./practice/18-object-state/object-state.jsx";
 import ArrayAddDelete from "./practice/19-array-add-delete/array-add-delete.jsx";
 import ArrayUpdate from "./practice/20-array-update/array-update.jsx";
 import DerivedState from "./practice/21-derived-state/derived-state.jsx";
+import UseEffect from "./practice/22-useeffect/useeffect.jsx";
 
 // 실습 페이지 키워드 목록
 const practiceKeyword = [
@@ -44,8 +45,9 @@ const practiceKeyword = [
   "ArrayAddDelete",
   "ArrayUpdate",
   "DerivedState",
+  "UseEffect",
 ];
-const currentPage = practiceKeyword[21];
+const currentPage = practiceKeyword[22];
 
 export default function App() {
   // 키워드에 맞는 페이지를 반환
@@ -74,6 +76,7 @@ export default function App() {
       {currentPage === "ArrayAddDelete" && <ArrayAddDelete />}
       {currentPage === "ArrayUpdate" && <ArrayUpdate />}
       {currentPage === "DerivedState" && <DerivedState />}
+      {currentPage === "UseEffect" && <UseEffect />}
     </>
   );
 }

@@ -1,0 +1,7 @@
+.useEffect {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 16px;
+
+  margin: 24px;
+}
