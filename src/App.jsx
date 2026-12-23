@@ -22,6 +22,7 @@ import DerivedState from "./practice/21-derived-state/derived-state.jsx";
 import UseEffect from "./practice/22-useeffect/useeffect.jsx";
 import HeartCombo from "./practice/23-heart-combo/heart-combo.jsx";
 import EffectDeps from "./practice/24-effect-deps/effect-deps.jsx";
+import EffectCleanupSearch from "./practice/25-effect-cleanup-search/effect-cleanup-search.jsx";
 
 // 실습 페이지 키워드 목록
 const practiceKeyword = [
@@ -50,8 +51,9 @@ const practiceKeyword = [
   "UseEffect",
   "HeartCombo",
   "EffectDeps",
+  "EffectCleanupSearch",
 ];
-const currentPage = practiceKeyword[24];
+const currentPage = practiceKeyword[25];
 
 export default function App() {
   // 키워드에 맞는 페이지를 반환
@@ -83,6 +85,7 @@ export default function App() {
       {currentPage === "UseEffect" && <UseEffect />}
       {currentPage === "HeartCombo" && <HeartCombo />}
       {currentPage === "EffectDeps" && <EffectDeps />}
+      {currentPage === "EffectCleanupSearch" && <EffectCleanupSearch />}
     </>
   );
 }
