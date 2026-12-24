@@ -1,10 +1,8 @@
-/* 둥둥 떠다니는 효과 */
 @keyframes floating {
   0%,
   100% {
     transform: translateY(0);
   }
-
   50% {
     transform: translateY(-10px);
   }
@@ -14,21 +12,18 @@
   from {
     transform: rotate(-8deg);
   }
-
   to {
     transform: rotate(8deg);
   }
 }
 
-/* 전체 배경 */
 .container {
-  min-height: 100vh;
+  min-height: 100dvh;
   display: grid;
   place-items: center;
   padding: 40px 20px;
 }
 
-/* 전체 레이아웃 */
 .pet-studio {
   width: min(100%, 560px);
   display: flex;
@@ -36,16 +31,13 @@
   gap: 24px;
 }
 
-/* 제목 */
 .pet-studio h2 {
-  margin: 0;
   text-align: center;
-  font-size: 36px;
+  font-size: 2.25rem;
   font-weight: 900;
   letter-spacing: -2px;
 }
 
-/* 캐릭터 배경 */
 .pet-room {
   min-height: 280px;
   display: grid;
@@ -57,7 +49,6 @@
   background-size: 24px 24px;
 }
 
-/* 캐릭터 */
 .character {
   position: relative;
   margin-top: 20px;
@@ -71,7 +62,6 @@
   line-height: 1;
 }
 
-/* 머리 장식 */
 .hat {
   position: absolute;
   top: -30px;
@@ -80,39 +70,34 @@
   line-height: 1;
 }
 
-/* 캐릭터 이름 */
 .pet-studio h3 {
-  margin: 0;
   min-height: 32px;
   text-align: center;
-  font-size: 26px;
+  font-size: 1.625rem;
   font-weight: 800;
 }
 
-/* 버튼들 영역 설정 */
 .options {
   display: flex;
   flex-direction: column;
   gap: 22px;
 }
 
-/* 옵션 제목 */
 .option label {
   display: block;
   margin-bottom: 12px;
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 700;
 }
 
-/* 이름 입력 */
 .option input {
   width: 100%;
   padding: 12px 0;
-  border: none;
+  border: 0;
   border-bottom: 2px solid #222;
   background: transparent;
   outline: none;
-  font-size: 24px;
+  font-size: 1.5rem;
   font-weight: 700;
 }
 
@@ -120,22 +105,20 @@
   border-color: #7454ff;
 }
 
-/* 버튼 정렬 */
 .buttons {
   display: flex;
   gap: 10px;
 }
 
-/* 선택 버튼 */
 .buttons button {
   flex: 1;
   min-width: 0;
   height: 72px;
   padding: 0;
-  background: white;
+  background: #fff;
   border: 2px solid transparent;
   border-radius: 14px;
-  font-size: 32px;
+  font-size: 2rem;
   cursor: pointer;
   transition: 0.15s;
 }
@@ -149,10 +132,10 @@
   transform: scale(0.9);
 }
 
-/* 랜덤 버튼 */
 .buttons .random {
   background: #e9e4ff;
-  border: 2px dashed #a794ff;
+  border-style: dashed;
+  border-color: #a794ff;
 }
 
 .buttons .random:hover {
@@ -160,7 +143,6 @@
   border-color: #7454ff;
 }
 
-/* 뽑기 진행 중 */
 .buttons button:disabled {
   cursor: wait;
   opacity: 0.5;

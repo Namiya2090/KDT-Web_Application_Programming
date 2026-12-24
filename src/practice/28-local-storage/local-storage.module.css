@@ -2,17 +2,12 @@
   max-width: 420px;
   margin: 60px auto;
   padding: 24px;
-  background-color: #f8fafc;
   border-radius: 16px;
+  background: #f8fafc;
   box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
   text-align: center;
-  font-family:
-    system-ui,
-    -apple-system,
-    sans-serif;
 }
 
-/* 8칸 픽셀 패드: 가로 4칸 x 세로 2줄 배치 */
 .pixelBoard {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -21,12 +16,12 @@
 }
 
 .cell {
-  aspect-ratio: 1 / 1;
-  font-size: 1.75rem;
+  aspect-ratio: 1;
   border: 2px solid #cbd5e1;
   border-radius: 12px;
-  background-color: #ffffff;
+  background: #fff;
   color: #94a3b8;
+  font-size: 1.75rem;
   cursor: pointer;
   transition:
     transform 0.1s ease,
@@ -37,32 +32,28 @@
 .cell:hover {
   border-color: #64748b;
 }
-
 .cell:active {
   transform: scale(0.94);
 }
 
-/* 활성화된(채워진) 픽셀 */
 .active {
-  background-color: #1e293b;
   border-color: #1e293b;
+  background: #1e293b;
   color: #f8fafc;
 }
 
-/* 하단 버튼 영역 */
 .actions {
   display: flex;
   gap: 8px;
-  justify-content: center;
 }
 
 .actionBtn {
   flex: 1;
   padding: 10px 14px;
+  border: 0;
+  border-radius: 8px;
   font-size: 0.95rem;
   font-weight: 600;
-  border: none;
-  border-radius: 8px;
   cursor: pointer;
   transition:
     opacity 0.15s ease,
@@ -72,22 +63,19 @@
 .actionBtn:hover {
   opacity: 0.9;
 }
-
 .actionBtn:active {
   transform: scale(0.97);
 }
 
 .saveBtn {
-  background-color: #2563eb;
-  color: #ffffff;
+  background: #2563eb;
+  color: #fff;
 }
-
 .clearBtn {
-  background-color: #e2e8f0;
+  background: #e2e8f0;
   color: #334155;
 }
-
 .loadBtn {
-  background-color: #10b981;
-  color: #ffffff;
+  background: #10b981;
+  color: #fff;
 }

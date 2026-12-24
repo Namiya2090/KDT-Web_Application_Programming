@@ -46,7 +46,7 @@ export default function PortalModal() {
 
   // 토스트 요소
   const notice = (
-    <aside role="status">
+    <aside role="status" className={styles.toast}>
       {toast}
       <button
         onClick={() => {

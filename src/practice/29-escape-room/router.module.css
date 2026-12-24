@@ -1,0 +1,40 @@
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  border-bottom: 1px solid #27272a;
+  background: #18181b;
+}
+
+.link {
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: #e4e4e7;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.link:hover {
+  background: #27272a;
+  color: #fff;
+}
+
+.link:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 2px;
+}
+
+.active {
+  background: #3f3f46;
+  color: #fff;
+}
+
+.main {
+  padding: 24px 20px;
+}
