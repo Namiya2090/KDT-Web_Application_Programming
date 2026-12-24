@@ -1,0 +1,173 @@
+/* 둥둥 떠다니는 효과 */
+@keyframes floating {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes shake {
+  from {
+    transform: rotate(-8deg);
+  }
+
+  to {
+    transform: rotate(8deg);
+  }
+}
+
+/* 전체 배경 */
+.container {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 40px 20px;
+}
+
+/* 전체 레이아웃 */
+.pet-studio {
+  width: min(100%, 560px);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* 제목 */
+.pet-studio h2 {
+  margin: 0;
+  text-align: center;
+  font-size: 36px;
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+/* 캐릭터 배경 */
+.pet-room {
+  min-height: 280px;
+  display: grid;
+  place-items: center;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: background-color 0.3s;
+  background-image: radial-gradient(#ffffff70 8px, transparent 4px);
+  background-size: 24px 24px;
+}
+
+/* 캐릭터 */
+.character {
+  position: relative;
+  margin-top: 20px;
+  text-align: center;
+  filter: drop-shadow(0 12px 0 #00000012);
+  animation: floating 3s ease-in-out infinite;
+}
+
+.pet {
+  font-size: 160px;
+  line-height: 1;
+}
+
+/* 머리 장식 */
+.hat {
+  position: absolute;
+  top: -30px;
+  width: 100%;
+  font-size: 85px;
+  line-height: 1;
+}
+
+/* 캐릭터 이름 */
+.pet-studio h3 {
+  margin: 0;
+  min-height: 32px;
+  text-align: center;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+/* 버튼들 영역 설정 */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* 옵션 제목 */
+.option label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* 이름 입력 */
+.option input {
+  width: 100%;
+  padding: 12px 0;
+  border: none;
+  border-bottom: 2px solid #222;
+  background: transparent;
+  outline: none;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.option input:focus {
+  border-color: #7454ff;
+}
+
+/* 버튼 정렬 */
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+/* 선택 버튼 */
+.buttons button {
+  flex: 1;
+  min-width: 0;
+  height: 72px;
+  padding: 0;
+  background: white;
+  border: 2px solid transparent;
+  border-radius: 14px;
+  font-size: 32px;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.buttons button:hover {
+  border-color: #222;
+  transform: translateY(-4px);
+}
+
+.buttons button:active {
+  transform: scale(0.9);
+}
+
+/* 랜덤 버튼 */
+.buttons .random {
+  background: #e9e4ff;
+  border: 2px dashed #a794ff;
+}
+
+.buttons .random:hover {
+  background: #dcd4ff;
+  border-color: #7454ff;
+}
+
+/* 뽑기 진행 중 */
+.buttons button:disabled {
+  cursor: wait;
+  opacity: 0.5;
+  transform: none;
+}
+
+.buttons .random:disabled {
+  opacity: 1;
+  animation: shake 0.15s infinite alternate;
+}

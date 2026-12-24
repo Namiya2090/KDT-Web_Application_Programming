@@ -24,6 +24,7 @@ import HeartCombo from "./practice/23-heart-combo/heart-combo.jsx";
 import EffectDeps from "./practice/24-effect-deps/effect-deps.jsx";
 import EffectCleanupSearch from "./practice/25-effect-cleanup-search/effect-cleanup-search.jsx";
 import PortalModal from "./practice/26-portal-modal/portal-modal.jsx";
+import MyEmojiPet from "./practice/27-my-emoji-pet/my-emoji-pet.jsx";
 
 // 실습 페이지 키워드 목록
 const practiceKeyword = [
@@ -54,8 +55,9 @@ const practiceKeyword = [
   "EffectDeps",
   "EffectCleanupSearch",
   "PortalModal",
+  "MyEmojiPet",
 ];
-const currentPage = practiceKeyword[26];
+const currentPage = practiceKeyword[27];
 
 export default function App() {
   // 키워드에 맞는 페이지를 반환
@@ -89,6 +91,7 @@ export default function App() {
       {currentPage === "EffectDeps" && <EffectDeps />}
       {currentPage === "EffectCleanupSearch" && <EffectCleanupSearch />}
       {currentPage === "PortalModal" && <PortalModal />}
+      {currentPage === "MyEmojiPet" && <MyEmojiPet />}
     </>
   );
 }
