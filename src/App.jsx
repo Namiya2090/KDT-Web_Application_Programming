@@ -32,7 +32,8 @@ import EffectCleanupSearch from "./practice/25-effect-cleanup-search/effect-clea
 import PortalModal from "./practice/26-portal-modal/portal-modal.jsx";
 import MyEmojiPet from "./practice/27-my-emoji-pet/my-emoji-pet.jsx";
 import LocalStorage from "./practice/28-local-storage/local-storage.jsx";
-import Router from "./practice/29-escape-room/router.jsx";
+import Router from "./practice/29-router/router.jsx";
+import DynamicRouter from "./practice/30-dynamic-router/dynamic-router.jsx";
 
 // 실습 라우트 설정 배열
 // - path: 라우트 매칭용 경로
@@ -151,6 +152,11 @@ const practiceRoutes = [
     path: "/29-router/*",
     name: "29. Router",
     element: <Router />,
+  },
+  {
+    path: "/30-dynamic-router/*",
+    name: "30. DynamicRouter",
+    element: <DynamicRouter />,
   },
 ];
 
