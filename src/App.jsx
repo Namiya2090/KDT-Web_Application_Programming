@@ -1,5 +1,8 @@
 import { BrowserRouter, Routes, Route, Link, NavLink } from "react-router";
+
 import styles from "./App.module.css";
+
+// 실습 컴포넌트들
 
 import ClickCounter from "./practice/01-click-counter/click-counter.jsx";
 import LightSwitch from "./practice/02-light-switch-app/light-switch-app.jsx";
@@ -29,8 +32,12 @@ import EffectCleanupSearch from "./practice/25-effect-cleanup-search/effect-clea
 import PortalModal from "./practice/26-portal-modal/portal-modal.jsx";
 import MyEmojiPet from "./practice/27-my-emoji-pet/my-emoji-pet.jsx";
 import LocalStorage from "./practice/28-local-storage/local-storage.jsx";
-import EscapeRoomRouter from "./practice/29-escape-room/router.jsx";
+import Router from "./practice/29-escape-room/router.jsx";
 
+// 실습 라우트 설정 배열
+// - path: 라우트 매칭용 경로
+// - name: 목록 화면에 표시할 라벨
+// - element: 해당 경로에 렌더링할 JSX 엘리먼트(인스턴스)
 const practiceRoutes = [
   {
     path: "/01-click-counter",
@@ -141,29 +148,30 @@ const practiceRoutes = [
     element: <LocalStorage />,
   },
   {
-    path: "/29-escape-room/*",
-    name: "29. EscapeRoom",
-    element: <EscapeRoomRouter />,
+    path: "/29-router/*",
+    name: "29. Router",
+    element: <Router />,
   },
 ];
 
+// 메인 실습 목록 화면
 function Home() {
   return (
     <div className={styles.container}>
+      {/* 페이지 제목 */}
       <h1 className={styles.title}>React 실습 목록</h1>
+
+      {/* 실습 항목 리스트 */}
       <ul className={styles.list}>
         {practiceRoutes.map((route) => {
+          // <NavLink>의 to 속성에는 와일드카드("/*")가 들어갈 수 없으므로 제거
           const to = route.path.replace("/*", "");
+
           return (
+            // React 리스트 렌더링 시 각 항목을 구분하기 위한 고유 key
             <li key={route.path}>
-              <NavLink
-                to={to}
-                className={({ isActive }) =>
-                  isActive
-                    ? `${styles.itemLink} ${styles.active}`
-                    : styles.itemLink
-                }
-              >
+              {/* 클릭 시 새로고침 없이 클라이언트 라우팅으로 해당 실습 페이지 이동 */}
+              <NavLink to={to} className={styles.itemLink}>
                 {route.name}
               </NavLink>
             </li>
@@ -174,20 +182,29 @@ function Home() {
   );
 }
 
+// 앱 최상위 컴포넌트
 export default function App() {
   return (
     <BrowserRouter>
+      {/* 모든 페이지 상단에 고정 표시되는 공통 내비게이션 바 */}
       <nav className={styles.nav}>
+        {/* 활성 상태 표시가 필요 없는 단순 홈 이동 링크이므로 <Link> 사용 */}
         <Link to="/" className={styles.homeLink}>
           🏠 목록으로 돌아가기
         </Link>
       </nav>
 
+      {/* 현재 브라우저 URL과 일치하는 첫 번째 <Route>를 찾아 렌더링 */}
       <Routes>
+        {/* 루트 경로: 실습 목록 화면 */}
         <Route path="/" element={<Home />} />
+
+        {/* practiceRoutes 배열을 순회하며 각 실습의 <Route>를 동적으로 생성 */}
         {practiceRoutes.map((route) => (
           <Route key={route.path} path={route.path} element={route.element} />
         ))}
+
+        {/* 위 라우트 중 아무것도 매칭되지 않을 때 보여줄 폴백(404) 화면 */}
         <Route
           path="*"
           element={

@@ -73,13 +73,6 @@
   color: #1d4ed8;
 }
 
-.active {
-  background-color: #dbeafe;
-  border-color: #3b82f6;
-  color: #1e40af;
-  font-weight: 600;
-}
-
 .notFound {
   padding: 40px 24px;
   text-align: center;
