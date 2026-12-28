@@ -35,6 +35,7 @@ import LocalStorage from "./practice/28-local-storage/local-storage.jsx";
 import Router from "./practice/29-router/router.jsx";
 import DynamicRouter from "./practice/30-dynamic-router/dynamic-router.jsx";
 import MovieFilter from "./practice/31-movie-filter/movie-filter.jsx";
+import SearchShow from "./practice/32-search-show/search-show.jsx";
 
 // 실습 라우트 설정 배열
 // - path: 라우트 매칭용 경로
@@ -163,6 +164,11 @@ const practiceRoutes = [
     path: "/31-movie-filter/*",
     name: "31. MovieFilter",
     element: <MovieFilter />,
+  },
+  {
+    path: "/32-search-show",
+    name: "32. SearchShow",
+    element: <SearchShow />,
   },
 ];
 

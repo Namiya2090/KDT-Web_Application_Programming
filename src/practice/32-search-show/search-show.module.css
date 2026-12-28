@@ -1,0 +1,196 @@
+.page {
+  min-height: 100vh;
+  padding: 28px 32px;
+  background: #0d131a;
+  color: #e6edf3;
+}
+
+.title {
+  margin: 0 0 22px;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.searchForm {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.label {
+  font-size: 1.05rem;
+  color: #e6edf3;
+  white-space: nowrap;
+}
+
+.input {
+  width: 280px;
+  padding: 10px 14px;
+  border: 1px solid #475569;
+  border-radius: 10px;
+  background: #141c24;
+  color: #f8fafc;
+  font-size: 1rem;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #b7ebd6;
+}
+
+.select {
+  appearance: none;
+  -webkit-appearance: none;
+  min-width: 190px;
+  padding: 10px 36px 10px 14px;
+  border: 1px solid #475569;
+  border-radius: 10px;
+  background-color: #141c24;
+  background-image:
+    linear-gradient(45deg, transparent 50%, #94a3b8 50%),
+    linear-gradient(135deg, #94a3b8 50%, transparent 50%);
+  background-position:
+    calc(100% - 19px) 50%,
+    calc(100% - 14px) 50%;
+  background-size:
+    5px 5px,
+    5px 5px;
+  background-repeat: no-repeat;
+  color: #f8fafc;
+  font-size: 1rem;
+  outline: none;
+  cursor: pointer;
+}
+
+.select:open {
+  background-image:
+    linear-gradient(135deg, transparent 50%, #94a3b8 50%),
+    linear-gradient(45deg, #94a3b8 50%, transparent 50%);
+}
+
+.submitBtn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #b7ebd6;
+  color: #0b1412;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.submitBtn:disabled {
+  background: #5b736a;
+  color: #16201c;
+  cursor: not-allowed;
+}
+
+.statusText {
+  margin: 0 0 18px;
+  font-size: 1.05rem;
+  color: #cbd5e1;
+}
+
+.errorBox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 18px;
+  color: #fca5a5;
+}
+
+.retryBtn {
+  padding: 6px 12px;
+  border: 1px solid #64748b;
+  border-radius: 8px;
+  background: #1e293b;
+  color: #f8fafc;
+  cursor: pointer;
+}
+
+.summary {
+  margin: 0 0 18px;
+  font-size: 1.15rem;
+  color: #e2e8f0;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 24px;
+  padding: 18px 26px;
+  border-radius: 14px;
+  background: #16212c;
+  overflow: hidden;
+}
+
+/* 이미지처럼 카드 왼쪽에 붙는 민트색 강조 바 */
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 8px;
+  background: #b7ebd6;
+}
+
+.cardTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.cardDate {
+  font-size: 1.05rem;
+  color: #94a3b8;
+  font-variant-numeric: tabular-nums;
+}
+
+.cardPrice {
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: #f8fafc;
+  font-variant-numeric: tabular-nums;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.pageBtn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #b7ebd6;
+  color: #0b1412;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pageBtn:disabled {
+  background: #4b615d;
+  color: #151e1c;
+  cursor: not-allowed;
+}
