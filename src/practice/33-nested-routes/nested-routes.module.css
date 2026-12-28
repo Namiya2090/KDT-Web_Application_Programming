@@ -1,0 +1,90 @@
+/* 현재 주소 표시 */
+.address {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 12px 16px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+}
+
+.address code {
+  flex: 1;
+  color: #555;
+  font-size: 14px;
+}
+
+.address button {
+  padding: 7px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #333;
+  color: white;
+  cursor: pointer;
+}
+
+.address button:hover {
+  background-color: #555;
+}
+
+/* Layout */
+.container {
+  margin: 24px;
+}
+
+.title {
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.layoutLink {
+  display: inline-block;
+  margin-right: 12px;
+  padding: 9px 16px;
+  border-radius: 6px;
+  background-color: #333;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.layoutLink:hover {
+  background-color: #555;
+}
+
+/* 신발 목록 */
+.shoeList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.shoeLink {
+  display: block;
+  min-width: 120px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  color: #333;
+  text-align: center;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.shoeLink:hover {
+  border-color: #333;
+  background-color: #f5f5f5;
+}
+
+/* 신발 상세 */
+.detail {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f5f5f5;
+  color: #222;
+  font-size: 18px;
+  font-weight: bold;
+}
