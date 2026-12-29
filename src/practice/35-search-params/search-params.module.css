@@ -1,0 +1,65 @@
+.main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 20px 16px;
+}
+
+.resetButton {
+  margin-top: 12px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  background-color: #e9eff8;
+  color: #1f4b8f;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.resetButton:hover {
+  background-color: #dce6f5;
+}
+
+.empty {
+  margin: 24px 0;
+  padding: 20px 0;
+  border-top: 1px solid #e5e8eb;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  margin-top: 26px;
+}
+
+.navButton {
+  min-width: 96px;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 10px;
+  background-color: #eef2f7;
+  color: #6b778c;
+  font-size: 17px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.navButton:not(:disabled) {
+  background-color: #e3ebf6;
+  color: #1f4b8f;
+}
+
+.navButton:disabled {
+  cursor: default;
+}
+
+.pageInfo {
+  font-size: 18px;
+  font-weight: 500;
+  color: #111827;
+  font-variant-numeric: tabular-nums;
+}

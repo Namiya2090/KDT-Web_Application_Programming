@@ -1,0 +1,64 @@
+.article {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 20px 16px;
+  border-top: 1px solid #e5e8eb;
+}
+
+.album {
+  position: relative;
+  display: inline-block;
+  vertical-align: middle;
+  width: 52px;
+  height: 52px;
+  margin-right: 14px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    #1c2419 0 36%,
+    #2f3b29 37% 58%,
+    #1c2419 59% 100%
+  );
+}
+
+.album::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.album0::after {
+  background-color: #6b9eff;
+}
+
+.album1::after {
+  background-color: #f59e0b;
+}
+
+.album2::after {
+  background-color: #34d399;
+}
+
+.title {
+  vertical-align: middle;
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.meta {
+  margin: 18px 0 0;
+  font-size: 19px;
+  color: #4b5563;
+}
+
+.hint {
+  margin: 22px 0 0;
+  font-size: 19px;
+  color: #4b5563;
+}

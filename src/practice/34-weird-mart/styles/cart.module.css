@@ -1,0 +1,95 @@
+/* 섹션 공통 스타일 */
+.section {
+  padding: 36px;
+  background-color: #fff;
+  border-radius: 0 0 24px 24px;
+}
+
+.section h2 {
+  font-size: 24px;
+  word-break: keep-all;
+}
+
+.section button {
+  margin-top: 24px;
+  padding: 16px;
+  width: 100%;
+  border-radius: 14px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* 설명 문구 */
+.description {
+  margin-top: 8px;
+  color: #50656b;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+/* 가격 표시 */
+.price {
+  color: rgb(7, 111, 127);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* 내 가방 */
+.empty {
+  margin-top: 24px;
+  padding: 48px 12px;
+  border-radius: 14px;
+  background-color: #f3f8f7;
+  color: #50656b;
+  text-align: center;
+}
+
+.cart-item {
+  padding: 18px 0;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  border-bottom: 1px solid #e4eeec;
+}
+
+.cart-item .product-icon {
+  font-size: 32px;
+}
+
+.cart-item h3 {
+  font-size: 18px;
+}
+
+.cart-item .price {
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.reset {
+  background-color: rgb(7, 111, 127);
+  color: #fff;
+}
+
+.reset:hover {
+  background-color: #045765;
+}
+
+/* 반응형 */
+@media (max-width: 540px) {
+  .section {
+    padding: 18px 16px;
+  }
+
+  .section h2 {
+    font-size: 20px;
+  }
+
+  .cart-item {
+    gap: 10px;
+  }
+
+  .cart-item h3,
+  .price {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,181 @@
+/* 섹션 공통 스타일 */
+.section {
+  padding: 36px;
+  background-color: #fff;
+  border-radius: 0 0 24px 24px;
+}
+
+.section h2 {
+  font-size: 24px;
+  word-break: keep-all;
+}
+
+.section button {
+  margin-top: 24px;
+  padding: 16px;
+  width: 100%;
+  border-radius: 14px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* 설명 문구 */
+.description {
+  margin-top: 8px;
+  color: #50656b;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+/* 가격 표시 */
+.price {
+  color: rgb(7, 111, 127);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* 카테고리 */
+.category {
+  display: flex;
+  gap: 8px;
+}
+
+.category button {
+  font-weight: 400;
+}
+
+/* 상품 검색 */
+.search-form {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-form input {
+  padding: 12px;
+  flex: 1;
+  min-width: 0;
+  border: 2px solid #e7e7e7;
+  border-radius: 12px;
+  background-color: #fff;
+  color: #434343;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.search-form button {
+  margin: 0;
+  padding: 12px;
+  width: fit-content;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+/* toolbar */
+.toolbar {
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  color: #50656b;
+  font-size: 14px;
+}
+
+.toolbar-sort {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.toolbar-sort select {
+  padding: 8px 10px;
+  border: 1px solid #e4eeec;
+  border-radius: 8px;
+  color: #434343;
+  font-size: 14px;
+}
+
+/* 상품 목록 */
+.product-list {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.product-card {
+  padding: 24px 8px;
+  border: 2px solid #e4eeec;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.product-card:hover,
+.product-card:focus-visible {
+  border-color: #ffea00;
+  background-color: #fffce1;
+}
+
+.product-icon {
+  font-size: 48px;
+}
+
+.product-card h3 {
+  margin: 14px 0 8px;
+  font-size: 18px;
+}
+
+/* pagination */
+.pagination {
+  margin-top: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+}
+
+.pagination button {
+  margin: 0;
+  min-width: 34px;
+  flex: 1;
+  font-size: 14px;
+}
+
+.pagination button.active {
+  border-color: #045765;
+  background-color: #045765;
+  color: #fff;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* 반응형 */
+@media (max-width: 760px) {
+  .product-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .section {
+    padding: 18px 16px;
+  }
+
+  .section h2 {
+    font-size: 20px;
+  }
+
+  .product-list {
+    gap: 10px;
+  }
+
+  .product-card h3,
+  .price {
+    font-size: 16px;
+  }
+}

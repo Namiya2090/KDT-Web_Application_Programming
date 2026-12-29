@@ -37,6 +37,8 @@ import DynamicRouter from "./practice/30-dynamic-router/dynamic-router.jsx";
 import MovieFilter from "./practice/31-movie-filter/movie-filter.jsx";
 import SearchShow from "./practice/32-search-show/search-show.jsx";
 import NestedRoutes from "./practice/33-nested-routes/nested-routes.jsx";
+import WeirdMart from "./practice/34-weird-mart/weird-mart.jsx";
+import SearchParams from "./practice/35-search-params/search-params.jsx";
 
 // 실습 라우트 설정 배열
 // - path: 라우트 매칭용 경로
@@ -175,6 +177,16 @@ const practiceRoutes = [
     path: "/33-nested-routes/*",
     name: "33. NestedRoutes",
     element: <NestedRoutes />,
+  },
+  {
+    path: "/34-weird-mart/*",
+    name: "34. WeirdMart",
+    element: <WeirdMart />,
+  },
+  {
+    path: "/35-search-params/*",
+    name: "35. SearchParams",
+    element: <SearchParams />,
   },
 ];
 
