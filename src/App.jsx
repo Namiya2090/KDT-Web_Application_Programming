@@ -39,6 +39,7 @@ import SearchShow from "./practice/32-search-show/search-show.jsx";
 import NestedRoutes from "./practice/33-nested-routes/nested-routes.jsx";
 import WeirdMart from "./practice/34-weird-mart/weird-mart.jsx";
 import SearchParams from "./practice/35-search-params/search-params.jsx";
+import SearchStation from "./practice/36-search-station/search-station.jsx";
 
 // 실습 라우트 설정 배열
 // - path: 라우트 매칭용 경로
@@ -187,6 +188,11 @@ const practiceRoutes = [
     path: "/35-search-params/*",
     name: "35. SearchParams",
     element: <SearchParams />,
+  },
+  {
+    path: "/36-search-station",
+    name: "36. SearchStation",
+    element: <SearchStation />,
   },
 ];
 
