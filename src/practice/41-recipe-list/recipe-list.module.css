@@ -1,0 +1,111 @@
+.main {
+  width: 800px;
+  padding: 24px;
+  border-radius: 8px;
+  margin: 24px auto;
+  background-color: #f7f7f1;
+}
+
+.mainTitle {
+  margin-bottom: 24px;
+  color: #183b30;
+  font-size: 1.5rem;
+}
+
+/* ------------------------------ */
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.container > a {
+  width: calc(33.33% - 16px);
+}
+
+.card {
+  width: 100%;
+  padding-bottom: 8px;
+  border: 1px solid #d9e1d8;
+  border-radius: 8px;
+  background-color: white;
+}
+
+.card:hover {
+  border-color: #1b5b43;
+}
+
+.cardImage {
+  border-radius: 8px 8px 0 0;
+}
+
+.cardTitle {
+  padding: 8px 8px 0;
+  color: #183b30;
+  font-size: 1.2rem;
+}
+
+.cookTime {
+  padding: 0 8px;
+  color: #577163;
+  font-size: 0.8rem;
+}
+
+/* ------------------------------ */
+
+.back {
+  color: #1b5b43;
+}
+
+.back:hover {
+  text-decoration: underline;
+}
+
+.detail {
+  display: flex;
+  gap: 16px;
+
+  padding: 16px;
+  margin-top: 16px;
+  border: 1px solid #d9e1d8;
+  border-radius: 8px;
+  background-color: white;
+}
+
+.detailImage {
+  height: 120px;
+  border-radius: 8px;
+}
+
+.cookInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cookTitle {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.cookTitle > h1 {
+  color: #183b30;
+  font-size: 1.5rem;
+}
+
+.cookTitle > p {
+  color: #577163;
+  font-size: 0.8rem;
+}
+
+.cookDetailTitle {
+  color: #183b30;
+  font-size: 1.2rem;
+}
+
+.cookSteps {
+  padding: 0 18px;
+  margin: 0;
+}

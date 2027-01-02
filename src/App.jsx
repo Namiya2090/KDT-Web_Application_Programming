@@ -44,6 +44,7 @@ import BuyTicket from "./practice/37-buy-ticket/buy-ticket.jsx";
 import CharacterJob from "./practice/38-character-job/character-job.jsx";
 import ZustandCounter from "./practice/39-zustand-counter/zustand-counter.jsx";
 import ZustandForge from "./practice/40-zustand-forge/zustand-forge.jsx";
+import RecipeList from "./practice/41-recipe-list/recipe-list.jsx";
 
 // 실습 라우트 설정 배열
 // - path: 라우트 매칭용 경로
@@ -217,6 +218,11 @@ const practiceRoutes = [
     path: "/40-zustand-forge",
     name: "40. ZustandForge",
     element: <ZustandForge />,
+  },
+  {
+    path: "/41-recipe-list/*",
+    name: "41. RecipeList",
+    element: <RecipeList />,
   },
 ];
 
