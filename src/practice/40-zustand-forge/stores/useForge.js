@@ -13,6 +13,13 @@ const useForge = create((set) => ({
         swords: state.swords + 1,
       };
     }),
+  lack: () =>
+    set((state) => {
+      if (state.ore >= 2) return;
+      return {
+        ore: 2,
+      };
+    }),
 }));
 
 export default useForge;

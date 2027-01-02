@@ -12,6 +12,7 @@ export default function Bag() {
       <p className={styles.bagHint}>
         {ore < 2 ? "재료 부족" : "철검 제작 가능"}
       </p>
+      <p>부족한 철광석 {ore < 2 ? 2 - ore : 0}개</p>
     </section>
   );
 }

@@ -49,7 +49,7 @@
   transform: translateY(-50%);
   width: 48px;
   height: 48px;
-  background: url("../../assets/40-zustand-forge-bag.svg") center / contain
+  background: url("../../assets/40-zustand-forge/bag.svg") center / contain
     no-repeat;
 }
 
@@ -170,11 +170,11 @@
 }
 
 .iconMine {
-  background-image: url("../../assets/40-zustand-forge-mine.svg");
+  background-image: url("../../assets/40-zustand-forge/mine.svg");
 }
 
 .iconCraft {
-  background-image: url("../../assets/40-zustand-forge-craft.svg");
+  background-image: url("../../assets/40-zustand-forge/craft.svg");
 }
 
 .status {
@@ -186,6 +186,42 @@
   font-weight: 600;
   color: #cbd5e1;
   z-index: 1;
+}
+
+.lack {
+  grid-column: 1 / -1;
+  width: 100%;
+  padding: 14px 24px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #2e3a52 0%, #232d42 100%);
+  border: 1.5px solid rgba(130, 154, 196, 0.55);
+  color: #eef4ff;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    filter 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.lack:hover:not(:disabled) {
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+  border-color: rgba(165, 188, 228, 0.8);
+}
+
+.lack:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.lack:disabled {
+  background: #202530;
+  border-color: rgba(148, 163, 184, 0.25);
+  color: #7c879b;
+  cursor: not-allowed;
 }
 
 @media (max-width: 640px) {
