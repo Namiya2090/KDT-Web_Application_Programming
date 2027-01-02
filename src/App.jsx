@@ -42,6 +42,8 @@ import SearchParams from "./practice/35-search-params/search-params.jsx";
 import SearchStation from "./practice/36-search-station/search-station.jsx";
 import BuyTicket from "./practice/37-buy-ticket/buy-ticket.jsx";
 import CharacterJob from "./practice/38-character-job/character-job.jsx";
+import ZustandCounter from "./practice/39-zustand-counter/zustand-counter.jsx";
+import ZustandForge from "./practice/40-zustand-forge/zustand-forge.jsx";
 
 // 실습 라우트 설정 배열
 // - path: 라우트 매칭용 경로
@@ -205,6 +207,16 @@ const practiceRoutes = [
     path: "/38-character-job",
     name: "38. CharacterJob",
     element: <CharacterJob />,
+  },
+  {
+    path: "/39-zustand-counter",
+    name: "39. ZustandCounter",
+    element: <ZustandCounter />,
+  },
+  {
+    path: "/40-zustand-forge",
+    name: "40. ZustandForge",
+    element: <ZustandForge />,
   },
 ];
 

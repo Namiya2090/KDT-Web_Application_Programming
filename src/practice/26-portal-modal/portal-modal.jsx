@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { createPortal } from "react-dom";
-import sunsetImg from "../../assets/sunset.jpg";
+import sunsetImg from "../../assets/26-portal-modal/sunset.jpg";
 import styles from "./portal-modal.module.css";
 
 export default function PortalModal() {

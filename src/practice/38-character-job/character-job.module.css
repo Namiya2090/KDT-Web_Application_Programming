@@ -92,11 +92,11 @@
 }
 
 .profileWarrior::before {
-  background-image: url("../../assets/warrior.svg");
+  background-image: url("../../assets/38-character-job/warrior.svg");
 }
 
 .profileWizard::before {
-  background-image: url("../../assets/wizard.svg");
+  background-image: url("../../assets/38-character-job/wizard.svg");
 }
 
 .profileLabel {
