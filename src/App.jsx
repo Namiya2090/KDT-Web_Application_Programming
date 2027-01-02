@@ -45,6 +45,7 @@ import CharacterJob from "./practice/38-character-job/character-job.jsx";
 import ZustandCounter from "./practice/39-zustand-counter/zustand-counter.jsx";
 import ZustandForge from "./practice/40-zustand-forge/zustand-forge.jsx";
 import RecipeList from "./practice/41-recipe-list/recipe-list.jsx";
+import StageDetail from "./practice/42-stage-detail/stage-detail.jsx";
 
 // 실습 라우트 설정 배열
 // - path: 라우트 매칭용 경로
@@ -223,6 +224,11 @@ const practiceRoutes = [
     path: "/41-recipe-list/*",
     name: "41. RecipeList",
     element: <RecipeList />,
+  },
+  {
+    path: "/42-state-detail/*",
+    name: "42. StageDetail",
+    element: <StageDetail />,
   },
 ];
 

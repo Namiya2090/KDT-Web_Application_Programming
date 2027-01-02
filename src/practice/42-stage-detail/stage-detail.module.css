@@ -1,0 +1,265 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  background-color: #212034;
+  color: #ffffff;
+}
+
+.brand {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.memberBadge {
+  color: #f3f4f6;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.main {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 22px 20px 36px;
+}
+
+.searchBar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.searchLabel {
+  font-size: 17px;
+  font-weight: 700;
+  color: #111827;
+  white-space: nowrap;
+}
+
+.searchInput {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  padding: 0 14px;
+  border: 1.5px solid #9ca3af;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #111827;
+  font-size: 16px;
+  outline: none;
+}
+
+.searchInput::placeholder {
+  color: #9ca3af;
+}
+
+.searchInput:focus {
+  border-color: #4b2e9b;
+}
+
+.searchButton {
+  height: 46px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 10px;
+  background-color: #4b2e9b;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.searchButton:hover {
+  background-color: #3d2482;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.emptyMessage {
+  padding: 24px 4px;
+  color: #374151;
+  font-size: 16px;
+}
+
+.card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: #2f3a4a;
+}
+
+.cardLink {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 110px 1fr auto;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 22px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.genre {
+  font-size: 16px;
+  font-weight: 700;
+  color: #6ee7b7;
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+.cardMeta {
+  margin: 0;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.92);
+  white-space: nowrap;
+}
+
+.cardJazz {
+  background: linear-gradient(90deg, #1b4d3e 0%, #195446 68%, #1e6b58 100%);
+}
+
+.cardJazz .genre {
+  color: #6ee7b7;
+}
+
+.cardJazz::after {
+  content: "";
+  position: absolute;
+  right: -28px;
+  top: 50%;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  transform: translateY(-50%);
+  background: repeating-radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.14) 0 3px,
+    transparent 3px 12px
+  );
+  pointer-events: none;
+}
+
+.cardAcoustic {
+  background: linear-gradient(90deg, #4b2d73 0%, #583585 70%, #6b4399 100%);
+}
+
+.cardAcoustic .genre {
+  color: #fcd34d;
+}
+
+.cardAcoustic::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 170px;
+  height: 100%;
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.14) 0 6px,
+    transparent 6px 14px
+  );
+  pointer-events: none;
+}
+
+.cardBand {
+  background: linear-gradient(90deg, #7c333c 0%, #8e3a43 70%, #9f464f 100%);
+}
+
+.cardBand .genre {
+  color: #fda4af;
+}
+
+.cardBand::after {
+  content: "";
+  position: absolute;
+  right: -10px;
+  bottom: -18px;
+  width: 140px;
+  height: 92px;
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.22) 2px,
+    transparent 2px
+  );
+  background-size: 14px 14px;
+  pointer-events: none;
+}
+
+.footer {
+  margin-top: 16px;
+}
+
+.backLink {
+  color: #3730a3;
+  font-size: 18px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.detailCard {
+  margin-top: 18px;
+  padding: 24px 28px;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 16px;
+}
+
+.detailTitle {
+  margin: 0 0 14px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: -0.02em;
+}
+
+.detailMeta {
+  margin: 0 0 14px;
+  font-size: 18px;
+  color: #1f2937;
+}
+
+.detailRow {
+  margin: 12px 0 0;
+  font-size: 18px;
+  color: #1f2937;
+}
+
+.detailRow strong {
+  color: #4b2e9b;
+  font-weight: 700;
+  margin-right: 8px;
+}
+
+.statusMessage {
+  font-size: 18px;
+  color: #111827;
+}
+
+.retryButton {
+  margin-left: 8px;
+  padding: 6px 12px;
+  border: 1px solid #4b2e9b;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #4b2e9b;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
